@@ -17,6 +17,7 @@ Pika is an open-source colour picker app for macOS. It is aimed at designers and
 - A design system tool
 - Overcomplicated
 - Unreliable
+- Able to record the screen / overly permissive
 
 ## Product and development
 
